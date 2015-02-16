@@ -4,5 +4,8 @@ TotalFreedomMod is a CraftBukkit server plugin designed primarily to support the
 ### Quick Guide
 1. Obtain a copy of [TotalFreedomMod](https://github.com/TotalFreedom/TotalFreedomMod/releases).
 2. Install _TotalFreedomMod.jar_ in your plugins directory.
-3. (Optional) Fork and edit TotalFreedomMod 
+3. (Optional) Fork and edit TotalFreedomMod
+
+### Obtaining TotalFreedomMod
+There are two ways to obtain a copy of TotalFreedomMod. The first and easiest is to download the latest version from [the releases page](https://github.com/TotalFreedom/TotalFreedomMod/releases). By obtaining your TotalFreedomMod copy through this method, you ensure that you always
 
