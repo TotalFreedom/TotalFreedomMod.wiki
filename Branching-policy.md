@@ -4,7 +4,7 @@ In order to keep TFM development organised, the following policy is in place for
 * The `master` branch always reflects the source code for the TFM version currently on the TotalFreedom server. Only `tfmXX` branches may be merged into this branch. When the version of TFM is updated on the server, the master branch must be updated accordingly. No commits may be made to this branch.
 
 * The `tfmXX` branches are the main development branches. The _XX_ represent two numbers indicating the version of TFM residing on the branch. 
-  * Work as expected, with no bugs in initial testing, unless the latest commit is prefixed with `[Bleeding]`
+  * Work as expected, with no bugs in initial testing, unless the latest commit is prefixed with _[Bleeding]_.
   * Meet all requirements of _Other branches_.
 
 * The `pr/XXX` branches indicate temporary pull request branches. They must be merged to the appropriate _tfmXX_ branch and deleted, after work is complete.
