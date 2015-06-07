@@ -11,12 +11,12 @@ For those who wish to contribute, we encourage you to fork the repository and su
 7. Push your branch and submit a pull request.
 
 ### Getting Started
-* Search the issue tracker for your bug report or feature request.
+* Search the issue tracker for your bug report or feature request. Developers eager to contribute to TotalFreedomMod are suggested to look for [accepted issues](https://github.com/TotalFreedom/TotalFreedomMod/labels/Issue%3A%20Accepted)
 * If the issue does not exist already, create it.
   * Clearly describe the issue.
   * If your issue is a bug, describe the steps needed to reproduce it.
   * If your issue is a feature request, ensure it fits TotalFreedomMod's goals and describe your feature in detail.
-* Fork the repository on GitHub.
+* Wait until the issue is discussed/accepted. An accepted issue will be labelled with _Issue: Accepted_. All other issues are still in discussion. You may start working on a pull request beforehand, but there's no guarantee that your PR will be accepted.
 
 ### Does the change fit TotalFreedomMod's goals?
 As a rough guideline, ask yourself the following questions to determine if your proposed change fits the TotalFreedomMod project's goals. Please remember that this is only a rough guideline and may or may not reflect the definitive answer to this question.
