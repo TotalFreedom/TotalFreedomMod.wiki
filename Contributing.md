@@ -34,7 +34,7 @@ As a rough guideline, ask yourself the following questions to determine if your 
 * Is a similar feature already present?
   Features that have very similar alternatives will not be added. For example: A command that temporarily bans a player from the server is very similar to the _/tban_ command and thus will likely not be accepted.
 
-## Making Changes ##
+### Making Changes
 * Create a topic branch from where you want to base your work.
   * This is **never** the master branch, but rather one of the `tfmXX` branches. See the [branching policy](https://github.com/TotalFreedom/TotalFreedomMod/wiki/Branching-policy) for more detail.
   * Name your branch something relevant to the change you are going to make.
@@ -44,29 +44,35 @@ As a rough guideline, ask yourself the following questions to determine if your 
     * Run `git checkout -b <name>`. Where `<name>` is the new branch name.
 * Make sure your change meets our [code requirements](#code-requirements).
 
-### Code requirements
-* Code must be written in [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style), and that it follows [Java Code Conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf).__
+#### Code requirements
+* Code must be written in [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style).
+* Code must follow the [Java Code Conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf).
 * No tabs; use 4 spaces for indentation.
-* No trailing whitespaces for code lines, comments or configuration files.
+* No trailing whitespaces may be present.
 * No CRLF line endings, only LF is allowed.
   * For Windows-based machines, you can configure Git to do this for your by running `git config --global core.autocrlf true`.
   * If you're running a Linux or Mac OSX, you should run `git config --global core.autocrlf input` instead.
   * For more information about line feeds. See this [this article](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
 * No 80 character line limit or 'weird' midstatement newlines.
-* Additions should be compiled, complete and tested before committing.
+* Additions should be compiled, complete and tested **before** committing.
 * Avoid using `org.bukkit.Server.dispatchCommand()`. Commits that make use of it will likely be rejected.
 * Files must always end with a newline.
 * Avoid nested code structures.
 
 ### Committing your changes
-* Check for unnecessary whitespace with `git diff --check` before committing.
+* First: **check that your code compiles and works!**
+* Open Git Bash in the project directory.
+* Check for unnecessary whitespace with `git diff --check`.
+* If your description is shorter than 60 characters:
+  * Run `git commit -am "Short description"`
+* Otherwise:
+  * Run
+```
+git commit -am "Long description
+which may span multiple lines."
+```
 * Describe your changes in the commit description.
-* For a prolonged description, continue on a new line.
-* The first description line should be once sentence and should not exceed 10 words.
-* The first description line should contain either:
-  * For a bug-related issue: "Resolves _#issue_".
-  * For a feature request: "Fixes _#issue_".
-  * "#issue" is the issue number number you based your work on.
+  * The first description line should be once sentence and should not exceed 11 words or 60 characters.
 
 #### Example commit message ####
 ```
