@@ -23,7 +23,8 @@ Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as w
 * For each unresolved library problem, do the following:
   * Click _New Library..._
   * Fill in the current exact case-sensitive TFM dependency name (`SpigotServer`, `BukkitTelnet`, `TF-WorldEdit`, and `TF-Essentials`) ![New Library](https://www.screenshottr.us/v/564dbba701fb678ad6adbcaf98fa6630/eac8ee4bab662dcf56cd4463b93d763d.png)
-  * Click _Add JAR/Folder..._, browse and select the appropriate dependency name.
+  * Click _Add JAR/Folder..._, browse and select the appropriate dependency name. ![Add JAR](https://pravi.us/onn)
+
 
 ### Compilation
-* 
+*
