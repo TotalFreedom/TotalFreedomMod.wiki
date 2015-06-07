@@ -16,6 +16,9 @@ Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as w
   * [TF-Essentials](https://github.com/TotalFreedom/TF-Essentials) ([download](https://github.com/TotalFreedom/TF-Essentials/releases))
   * [BukkitTelnet](https://github.com/TotalFreedom/BukkitTelnet) ([download](https://github.com/TotalFreedom/BukkitTelnet/releases))
   * [SpigotServer](http://www.spigotmc.org/)  ([download via BuildTools](http://www.spigotmc.org/wiki/buildtools/))
+* Open NetBeans. If you've never compiled TFM before, your Project Browser might look a bit like this:
+![Project Browser](https://pravi.us/t9u)
+* Right click on the top-level "TotalFreedomMod" item and click "Resolve Project Problems".
 
 ### Compilation
 * 
