@@ -76,9 +76,10 @@ which may span multiple lines."
 
 #### Example commit message ####
 ```
-Fixed bugs with /saconfig clear. Resolves #167
-Admins can now use /saconfig clear [ip] to remove the designated IP (only their own IPs can be removed. 
-They can also simply use /saconfig clear to remove all IPs but the current one. /saconfig clear is safe, 
+Fixed bugs with /saconfig clear.
+Admins can now use /saconfig clear [ip] to remove the designated IP
+(only their own IPs can be removed. They can also simply use /saconfig clear
+to remove all IPs but the current one. /saconfig clear is safe, 
 meaning you can't remove your current IP or an IP that doesn't belong to you.
 ```
 
@@ -90,11 +91,13 @@ meaning you can't remove your current IP or an IP that doesn't belong to you.
 * Do not add any prefixes or tags.
 
 ### Tips - How To Get Your Pull Request Accepted
+* **Ensure your changes compile and work**.
 * Please make sure your changes are written such as other features would be. For example: Commands have their own class and extend TFM_Command.
 * Do not increment the version number.
 * If you want to add multiple changes, please make one pull request per change. This way, it's easier to accept your changes faster and won't block the other changes if there is an issue with a specific line of code.
 * Please avoid having to add files in the main namespace where possible.
-* Please refrain from using an excessive amount of commits. As few as possible is generally the best.
+* Commit generously, but ensure all commits compile.
+* Do not open a new PR for an update.
 * Please do not spread your contribution over several pull-requests.
 
 ### Additional Resources
