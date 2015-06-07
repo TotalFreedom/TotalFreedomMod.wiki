@@ -26,7 +26,8 @@ Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as w
   * Click _Add JAR/Folder..._, browse and select the appropriate dependency name. ![Add JAR](https://pravi.us/onn)
 * Click _OK_, your should now see this:
 ![Project problems resolved](https://www.screenshottr.us/v/3767810d7dc3f010d6f897eed6dd3ce1/3eb1fc3af3d0352487ac1c229b1eb842.png)
-* Click close, your environment is now set up.
+* Click close, your environment is now set up. If you still see errors, you might not have installed the correct dependencies or there's a version mismatch. Recheck your dependencies and try again.
 
 ### Compilation
-*
+* Compiling is as easy as clicking one of the two Hammer icons. The left icon performs a quick-compile, leaving all pre-compiled class files in tact. The right icon performs a clean-compile, and thus deletes all precompiled class files before recompiling the whole project.
+![Project compilation](https://www.screenshottr.us/v/ef34cd94bd214e17090b5567a3d287c3/2bb34556418896b071468fd6f55271a1.png)
