@@ -36,9 +36,12 @@ As a rough guideline, ask yourself the following questions to determine if your 
 
 ## Making Changes ##
 * Create a topic branch from where you want to base your work.
-  * This is **never** the master branch.
+  * This is **never** the master branch, but rather one of the `tfmXX` branches. See the [branching policy](https://github.com/TotalFreedom/TotalFreedomMod/wiki/Branching-policy) for more detail.
   * Name your branch something relevant to the change you are going to make.
-  * To quickly create a topic branch based on master, use `git checkout master` followed by `git checkout -b <name>`. Avoid working directly on the `master` branch.
+  * To quickly create a topic branch based on the _tfm43_ branch:
+    * Open Git Bash in the project directory.
+    * Run `git checkout tfm43`.
+    * Run `git checkout -b <name>`. Where `<name>` is the new branch name.
 * Make sure your change meets our [code requirements](#code-requirements).
 
 ### Code requirements
