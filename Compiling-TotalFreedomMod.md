@@ -26,6 +26,7 @@ Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as w
   * Click _Add JAR/Folder..._, browse and select the appropriate dependency name. ![Add JAR](https://pravi.us/onn)
 * Click _OK_, your should now see this:
 ![Project problems resolved](https://www.screenshottr.us/v/3767810d7dc3f010d6f897eed6dd3ce1/3eb1fc3af3d0352487ac1c229b1eb842.png)
+* Click close, your environment is now set up.
 
 ### Compilation
 *
