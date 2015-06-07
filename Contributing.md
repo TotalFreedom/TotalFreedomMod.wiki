@@ -19,6 +19,7 @@ For those who wish to contribute, we encourage you to fork the repository and su
 * Wait until the issue is discussed/accepted. An accepted issue will be labelled with _Issue: Accepted_. All other issues are still in discussion. You may start working on a pull request beforehand, but there's no guarantee that your PR will be accepted.
 
 ### Does the change fit TotalFreedomMod's goals?
+**Note**: If your issue is labelled with _Issue: Accepted_, you may skip this step.
 As a rough guideline, ask yourself the following questions to determine if your proposed change fits the TotalFreedomMod project's goals. Please remember that this is only a rough guideline and may or may not reflect the definitive answer to this question.
 
 * Is the change in line with the principles of "Total Freedom"?
@@ -35,7 +36,7 @@ As a rough guideline, ask yourself the following questions to determine if your 
 
 ## Making Changes ##
 * Create a topic branch from where you want to base your work.
-  * This is usually the master branch.
+  * This is **never** the master branch.
   * Name your branch something relevant to the change you are going to make.
   * To quickly create a topic branch based on master, use `git checkout master` followed by `git checkout -b <name>`. Avoid working directly on the `master` branch.
 * Make sure your change meets our [code requirements](#code-requirements).
