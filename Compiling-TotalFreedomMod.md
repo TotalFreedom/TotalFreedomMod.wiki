@@ -5,4 +5,12 @@ Compiling TotalFreedomMod from source is the most reliable way to get the latest
 In order to compile TFM, the following is required to be installed on your computer.
 * [Java Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) (JDK7) or above.
 * [NetBeans 8.0.0](https://netbeans.org/downloads/) or above.
-Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as well.
+Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as well. Make sure that the "Make Context Menu entries" checkbox is checked.
+
+### Setup
+* Firstly, get the TFM source version of choice.
+  * If you have Git SCM installed, you can do this by browsing to a folder in which you'd like to store your java projects. **Note**: Git SCM makes a subfolder for you, so the folder does not have to be empty. Then open Git Bash in this folder. In Git Bash, type `git clone https://github.com/TotalFreedom/TotalFreedomMod.git`. Git will make and setup your local Git repository for you.
+  * If you don't have Git SCM installed, download the appropriate source version of TFM that you'd like to install. Go to TFM's [main repository](https://github.com/TotalFreedom/TotalFreedomMod) and select the branch that you'd like to compile in the top right corner of the screen.
+
+
+https://www.screenshottr.us/v/4c161d1e9dba6530a701d80200728409/29043bdca35a8f0745b27b034c6cc6a7.png
