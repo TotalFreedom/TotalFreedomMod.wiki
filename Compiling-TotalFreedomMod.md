@@ -6,7 +6,7 @@ In order to compile TFM, the following is required to be installed on your compu
 * [Java Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) (JDK7) or above.
 * [NetBeans 8.0.0](https://netbeans.org/downloads/) or above.
 
-Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as well. Make sure that the "Make Context Menu entries" checkbox is checked.
+Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as well. During installation, ensure that the "Make Context Menu entries" checkbox is checked.
 
 ### Setup
 * Firstly, get the TFM version of choice.
