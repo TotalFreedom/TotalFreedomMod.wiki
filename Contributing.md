@@ -1,4 +1,3 @@
-# Contributing to TotalFreedomMod #
 ###### Version 1.1 #######
 TotalFreedomMod is a CraftBukkit server plugin designed primarily to support the [Official TotalFreedom Minecraft Server](http://totalfreedom.me/). However, it can be used in a variety of other configurations with minimal fuss.
 
