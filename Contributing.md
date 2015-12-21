@@ -10,7 +10,7 @@ For those who wish to contribute, we encourage you to fork the repository and su
   * If a similar issue does not exist, make one.
   * Before continuing, Ensure your change meets the [pull request requirements](#pull-request-requirements).
   * If your change does not meet the pull request requirements, it may be closed without notice.
-3. Fork TotalFreedomMod to, if you haven not done so already.
+3. Fork TotalFreedomMod to, if you have not done so already.
 4. Make a branch dedicated to your change.
 5. Edit TotalFreedom's source.
   * Before continuing, ensure that the entire issue is addressed.
