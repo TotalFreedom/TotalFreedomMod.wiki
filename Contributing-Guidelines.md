@@ -1,16 +1,23 @@
 # Contributing to TotalFreedomMod #
+###### Version 1.1 #######
 TotalFreedomMod is a CraftBukkit server plugin designed primarily to support the [Official TotalFreedom Minecraft Server](http://totalfreedom.me/). However, it can be used in a variety of other configurations with minimal fuss.
 
 For those who wish to contribute, we encourage you to fork the repository and submit pull requests. Below you will find guidelines that explain this process in further detail.
 
 ## Quick Guide ##
-1. Create or find an issue on our [Issue Tracker](https://github.com/TotalFreedom/TotalFreedomMod/issues).
-2. Does your change fits TotalFreedomMod's goals?
-3. Fork TotalFreedomMod if you haven't done so already.
+1. Come up with an idea for a feature or find a bug.
+  *  If your proposed change is a new feature, ensure your change fits TotalFreedomMod's goals.
+2. Find your issue on the [issue tracker](https://github.com/TotalFreedom/TotalFreedomMod/issues).
+  * If a similar issue does not exist, make one.
+  * Before continuing, Ensure your change meets the [pull request requirements](#pull-request-requirements).
+  * If your change does not meet the pull request requirements, it may be closed without notice.
+3. Fork TotalFreedomMod to if you haven't done so already.
 4. Make a branch dedicated to your change.
-5. Make your change.
-6. Commit your change according to the [committing guidelines](#committing-your-changes).
-7. Push your branch and submit a pull request.
+5. Edit TotalFreedom's source.
+  * Before continuing, ensure that the entire issue is addressed.
+  * Before continuing, ensure that the the code meets the [code requirements](#code-requirements).
+7. Commit your change according to the [committing guidelines](#committing-your-changes).
+8. Push your branch and submit a pull request.
 
 ## Getting Started ##
 * Search the issue tracker for your bug report or feature request.
@@ -22,7 +29,6 @@ For those who wish to contribute, we encourage you to fork the repository and su
 
 ## Does the change fit TotalFreedomMod's goals? ##
 As a rough guideline, ask yourself the following questions to determine if your proposed change fits the TotalFreedomMod project's goals. Please remember that this is only a rough guideline and may or may not reflect the definitive answer to this question.
-
 * Is the change in line with the principles of "Total Freedom"?
   TotalFreedom is a freedom-based server. We don't normally make changes that restrict players unless absolutely necessary.
 
@@ -35,6 +41,13 @@ As a rough guideline, ask yourself the following questions to determine if your 
 * Is a similar feature already present?
   Features that have very similar alternatives will not be added. For example: A command that temporarily bans a player from the server is very similar to the _/tban_ command and thus will likely not be accepted.
 
+## Pull Request Requirements ##
+Due to the large amount of pull requests, and the effort it takes to review each PR, some requirements for pull requests have been imposed.
+* PRs must may only address issues which are marked as "accepted".
+* PRs must only address one issue per PR, not several.
+* PRs must not solely be grammar fixes or config-edits. Small edits such as these take very little effort to make and a lot more effort to review and integrate in the codebase.
+* PRs must be compiled and tested _before_ they are submitted. If your PR does not function, or has clearly not been tested, it may be closed without notice.
+
 ## Making Changes ##
 * Create a topic branch from where you want to base your work.
   * This is usually the latest version branch. (i.e. _TFM50_) See [[Branching Policy]] for more information.
@@ -43,7 +56,7 @@ As a rough guideline, ask yourself the following questions to determine if your 
 * Make sure your change meets our [code requirements](#code-requirements).
 
 #### Code requirements ####
-* Code must be written in [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style), and that it follows [Java Code Conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf).__
+* Code must be written in [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style), and that it follows __[Java Code Conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf).__
 * No tabs; use 4 spaces for indentation.
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
@@ -83,7 +96,6 @@ As a rough guideline, ask yourself the following questions to determine if your 
 ## Tips - How To Get Your Pull Request Accepted ##
 * Please make sure your changes are written such as other features would be. For example: Commands have their own class and extend TFM_Command.
 * Do not increment the version number.
-* If you want to add multiple changes, please make one pull request per change. This way, it's easier to accept your changes faster and won't block the other changes if there is an issue with a specific line of code.
 * Please avoid having to add files in the main namespace where possible.
 * Please refrain from using an excessive amount of commits. As few as possible is generally the best.
 * Please do not spread your contribution over several pull-requests.
