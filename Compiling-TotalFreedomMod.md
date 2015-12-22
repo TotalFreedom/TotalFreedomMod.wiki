@@ -31,5 +31,5 @@ Additionally, we recommend that you install [Git SCM](https://git-scm.com/) as w
 
 ### Compilation
 * Compiling is as easy as clicking one of the two Hammer icons. The left icon performs a quick-compile, leaving all pre-compiled class files in tact. The right icon performs a clean-compile, and thus deletes all precompiled class files before recompiling the whole project.
-* Now, TotalFreedomMod.jar should be in your project folder.
+* Now, TotalFreedomMod.jar should be in dist folder of your project folder.
 ![Project compilation](https://www.screenshottr.us/v/ef34cd94bd214e17090b5567a3d287c3/2bb34556418896b071468fd6f55271a1.png)
