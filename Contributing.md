@@ -44,7 +44,7 @@ As a rough guideline, ask yourself the following questions to determine if your 
 Due to a lot of pull requests, and the effort it takes to review each PR, some requirements for pull requests have been imposed.
 * PRs must only address issues which are marked as "accepted".
 * PRs must only address one issue per PR, not several.
-* PRs must not solely be grammar fixes, config-edits, or message rephrasing edits. Small edits such as these take very little effort to make and a lot more effort to review and integrate into the codebase.
+* PRs must not solely be grammar fixes, config-edits, single-line changes or message rephrasing edits. Small edits such as these take very little effort to make and a lot more effort to review and integrate into the codebase.
 * PRs must be compiled and tested _before_ they are submitted. If your PR does not function or has clearly not been tested, it may be closed without notice.
 
 ## Making Changes ##
