@@ -70,20 +70,16 @@ Due to a lot of pull requests, and the effort it takes to review each PR, some r
 
 ## Committing your changes ##
 * Check for unnecessary whitespace with `git diff --check` before committing.
+* Make sure your commit compiles before committing.
 * Describe your changes in the commit description.
 * For a prolonged description, please add continue on the full description.
 * The first description line should be one sentence and should not exceed 10 words.
-* The first description line should contain either:
-  * For a bug-related issue: "Fixes _#issue_".
-  * For a feature request: "Resolves _#issue_".
-  * "#issue" is the issue number you based your work on.
 
 #### Example commit message ####
-> Fixed bugs with /saconfig clear. Resolves #167  
+> Fixed bugs with /saconfig clear.
 > Admins can now use /saconfig clear [ip] to remove the designated IP (only their own IPs can be removed. 
 > They can also simply use /saconfig clear to remove all IPs but the current one. /saconfig clear is safe, 
 > meaning you can not remove your current IP or an IP that does not belong to you.
-
 
 ## Submitting Your Changes ##
 * Push your changes to the topic branch in your fork of the repository.
