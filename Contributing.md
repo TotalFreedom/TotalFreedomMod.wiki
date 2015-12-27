@@ -41,7 +41,7 @@ As a rough guideline, ask yourself the following questions to determine if your 
   Features that have very similar alternatives will not be added. For example, a command that temporarily bans a player from the server is very similar to the _/tban_ command and thus will likely not be accepted.
 
 ## Pull Request Requirements ##
-Due to a lot of pull requests, and the effort it takes to review each PR, some requirements for pull requests have been imposed.
+Due to a lot of pull requests, and the effort it takes to review each PR, some requirements for pull requests have been imposed. PRs opened that do not meet the pull request requirements may be closed.
 * PRs must only address issues which are marked as "accepted".
 * PRs must only address one issue per PR, not several.
 * PRs must not solely be grammar fixes, config-edits, single-line changes or message rephrasing edits. Small edits such as these take very little effort to make and a lot more effort to review and integrate into the codebase.
