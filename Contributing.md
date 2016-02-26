@@ -8,8 +8,9 @@ For those who wish to contribute, we encourage you to fork the repository and su
   *  If your proposed change is a new feature, ensure your change fits TotalFreedomMod's goals.
 2. Find your issue on the [issue tracker](https://github.com/TotalFreedom/TotalFreedomMod/issues).
   * If a similar issue does not exist, make one.
-  * Before continuing, Ensure your change meets the [pull request requirements](#pull-request-requirements).
-  * If your change does not meet the pull request requirements, it may be closed without notice.
+  * Before continuing, **Ensure your change meets the [pull request requirements](#pull-request-requirements)**.
+  * **If your change does not meet the pull request requirements, it may be closed without notice**.
+  * Keep in mind that you will need to sign a Contributor License Agreement.
 3. Fork TotalFreedomMod, if you have not done so already.
 4. Make a branch dedicated to your change.
 5. Edit TotalFreedom's source.
