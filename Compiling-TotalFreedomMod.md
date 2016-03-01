@@ -1,3 +1,6 @@
+**Note: This guide is not up to date for TFM 5.0.  
+ An improved version is coming soon.**
+
 ### Compiling
 Compiling TotalFreedomMod from source is the most reliable way to get the latest and most up-to-date version of TFM. Additionally, you can obtain versions of TFM designed for older CraftBukkit/Spigot versions.
 
