@@ -56,7 +56,7 @@ Due to a lot of pull requests, and the effort it takes to review each PR, some r
 * Make sure your change meets our [code requirements](#code-requirements).
 
 #### Code requirements ####
-* Code must be written in [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style), and that it follows __[Java Code Conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf).__
+* Code must be written in [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style), should follow __[Java Code Conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf).__
 * No tabs; use 4 spaces for indentation.
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
