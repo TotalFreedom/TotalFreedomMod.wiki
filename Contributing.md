@@ -90,7 +90,7 @@ Due to a lot of pull requests, and the effort it takes to review each PR, some r
 * Do not add any prefixes or tags.
 
 ## Tips - How To Get Your Pull Request Accepted ##
-* Please make sure your changes are written such as other features would be. For example, commands have their own class and extend TFM_Command.
+* Please make sure your changes are written such as other features would be. For example, commands have their own class and extend FreedomCommand.
 * Do not increment the version number.
 * Please avoid having to add files in the main namespace where possible.
 * Please refrain from using an excessive amount of commits. As few as possible is generally the best.
