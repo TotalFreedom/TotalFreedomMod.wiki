@@ -3,7 +3,7 @@ In order to keep TFM development organised, the following policy is in place for
 
 * The `master` branch always reflects the source code for the TFM version currently on the TotalFreedom server. Only `tfmXX` branches may be merged into this branch. When the version of TFM is updated on the server, the master branch must be updated accordingly. No commits may be made to this branch.
 
-* The `tfmXX` branches are the main development branches. The _XX_ represent two numbers indicating the version of TFM residing on the branch. 
+* The `tfmX.X-mcY.Y` branches are the main development branches. The _X.X_ represent two numbers indicating the version of TFM residing on the branch. The _Y.Y_ represent two numbers indicating the Minecraft version for which the TFM on this branch is designed.
   * Work as expected, with no bugs in initial testing, unless the latest commit is prefixed with _[Bleeding]_.
   * Meet all requirements of _Other branches_.
 
