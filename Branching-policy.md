@@ -7,6 +7,8 @@ In order to keep TFM development organised, the following policy is in place for
   * Work as expected, with no bugs in initial testing, unless the latest commit is prefixed with _[Bleeding]_.
   * Meet all requirements of _Other branches_.
 
+* The `tfmXX` branches are old branches. They will eventually all be migrated.
+
 * The `pr/XXX` branches indicate temporary pull request branches. They must be merged to the appropriate _tfmXX_ branch and deleted, after work is complete.
 
 * Other branches are development branches. Other branches are used for the development of new features, bug squashing and other contributions. The source on other branches are guaranteed to:
