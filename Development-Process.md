@@ -1,4 +1,3 @@
-### Branching
 In order to keep TFM development organised, the following policy is in place for branches on the TotalFreedomMod repository:
 
 * The `master` branch always reflects the source code for the TFM version currently on the TotalFreedom server. Only `tfmXX` branches may be merged into this branch. When the version of TFM is updated on the server, the master branch must be updated accordingly. No commits may be made to this branch.
