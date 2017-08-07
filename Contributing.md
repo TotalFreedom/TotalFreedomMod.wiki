@@ -5,27 +5,27 @@ For those who wish to contribute, we encourage you to fork the repository and su
 
 ## Quick Guide
 1. Come up with an idea for a feature or find a bug.
-  *  If your proposed change is a new feature, ensure your change fits TotalFreedomMod's goals.
+ *  If your proposed change is a new feature, ensure your change fits TotalFreedomMod's goals.
 2. Find your issue on the [issue tracker](https://github.com/TotalFreedom/TotalFreedomMod/issues).
-  * If a similar issue does not exist, make one.
-  * Before continuing, **Ensure your change meets the [pull request requirements](#pull-request-requirements)**.
-  * **If your change does not meet the pull request requirements, it may be closed without notice**.
-  * Keep in mind that you will need to sign a Contributor License Agreement.
+   * If a similar issue does not exist, make one.
+   * Before continuing, **Ensure your change meets the [pull request requirements](#pull-request-requirements)**.
+   * **If your change does not meet the pull request requirements, it may be closed without notice**.
+   * Keep in mind that you will need to sign a Contributor License Agreement.
 3. Fork TotalFreedomMod, if you have not done so already.
 4. Make a branch dedicated to your change.
 5. Edit TotalFreedom's source.
-  * Before continuing, ensure that the entire issue is addressed.
-  * Before continuing, ensure that the code meets the [code requirements](#code-requirements).
+    * Before continuing, ensure that the entire issue is addressed.
+    * Before continuing, ensure that the code meets the [code requirements](#code-requirements).
 7. Commit your change according to the [committing guidelines](#committing-your-changes).
 8. Push your branch and submit a pull request.
 
 ## Getting Started
-* Search the issue tracker for your bug report or feature request.
-* If the issue does not exist already, create it.
-  * Clearly describe the issue.
-  * If your issue is a bug, describe the steps needed to reproduce it.
-  * If your issue is a feature request, ensure it fits TotalFreedomMod's goals and describe your feature in detail.
-* Fork the repository on GitHub.
+1. Search the issue tracker for your bug report or feature request.
+2. If the issue does not exist already, create it.
+   * Clearly describe the issue.
+   * If your issue is a bug, describe the steps needed to reproduce it.
+   * If your issue is a feature request, ensure it fits TotalFreedomMod's goals and describe your feature in detail.
+3. Fork the repository on GitHub.
 
 ## Does the change fit TotalFreedomMod's goals?
 As a rough guideline, ask yourself the following questions to determine if your proposed change fits the TotalFreedomMod project's goals. Please remember that this is only a rough guideline and may or may not reflect the definitive answer to this question.
